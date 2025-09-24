@@ -4,6 +4,7 @@
  */
 function getLength(numbers) {
   // TODO
+  return numbers.length;
 }
 
 /**
@@ -12,6 +13,11 @@ function getLength(numbers) {
  */
 function getSum(numbers) {
   // TODO
+  let sum = 0;
+  for (let i = 0; i < numbers.length; i++) {
+    sum += numbers[i];
+  }
+  return sum;
 }
 
 /**
@@ -20,6 +26,9 @@ function getSum(numbers) {
  */
 function getMean(numbers) {
   // TODO
+  let length = getLength(numbers);
+  let value = getSum(numbers);
+  return value / length;
 }
 
 /**
@@ -28,6 +37,13 @@ function getMean(numbers) {
  */
 function getMin(numbers) {
   // TODO
+  let min = numbers[0];
+  for (let i = 1; i < numbers.length; i++) {
+    if (min > numbers[i]) {
+      min = numbers[i];
+    }
+  }
+  return min;
 }
 
 /**
@@ -36,6 +52,13 @@ function getMin(numbers) {
  */
 function getMax(numbers) {
   // TODO
+  let max = numbers[0];
+  for (let i = 1; i < numbers.length; i++) {
+    if (max < numbers[i]) {
+      max = numbers[i];
+    }
+  }
+  return max;
 }
 
 /**
@@ -44,6 +67,9 @@ function getMax(numbers) {
  */
 function getRange(numbers) {
   // TODO
+  let min = getMin(numbers);
+  let max = getMax(numbers);
+  return max - min;
 }
 
 /**
@@ -52,6 +78,13 @@ function getRange(numbers) {
  */
 function getEvens(numbers) {
   // TODO
+  let arr = [];
+  for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 === 0) {
+      arr.push(numbers[i]);
+    }
+  }
+  return arr;
 }
 
 /**
@@ -60,6 +93,13 @@ function getEvens(numbers) {
  */
 function getOdds(numbers) {
   // TODO
+  let arr = [];
+  for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 === 1) {
+      arr.push(numbers[i]);
+    }
+  }
+  return arr;
 }
 
 // === READ BUT DO NOT EDIT THE CODE BELOW ===
